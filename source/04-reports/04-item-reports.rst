@@ -104,8 +104,8 @@ Table 4.o (below): Header for Item Report and Standard Views of the Item Report
    * - 6
      - Metric_Types
      - *Semicolon-space delimited list of Metric_Types included in the report.*
-     - Total_Item_Requests; Unique_Items_Requests
-     - Total_Item_Requests; Unique_Items_Requests
+     - Total_Item_Requests; Unique_Item_Requests
+     - Total_Item_Requests; Unique_Item_Requests
 
    * - 7
      - Report_Filters
